@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Warmdry</string>
+
+    <!-- Disclaimer -->
+    <string name="disclaimer_title">⚠️ Advertencia Importante</string>
+    <string name="disclaimer_message">Warmdry genera calor intensivo en tu dispositivo para ayudar a evaporar agua.\n\n• Puede causar sobrecalentamiento\n• Puede reducir vida útil de batería\n• Puede dañar componentes si se usa excesivamente\n• No nos hacemos responsables por daños\n\n¿Aceptas estos riesgos?</string>
+    <string name="disclaimer_accept">Acepto y entiendo los riesgos</string>
+    <string name="disclaimer_decline">Cancelar</string>
+
+    <!-- Main Screen -->
+    <string name="mode_simple">Simple</string>
+    <string name="mode_expert">Experto</string>
+    <string name="start">Iniciar</string>
+    <string name="stop">Detener</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_description">Modo automático con configuración óptima</string>
+    <string name="duration">Duración: %d minutos</string>
+
+    <!-- Expert Mode -->
+    <string name="expert_description">Control granular de cada componente</string>
+    <string name="cpu_threads">Threads CPU: %d</string>
+    <string name="gpu_load">Carga GPU: %d%%</string>
+    <string name="brightness">Brillo: %d%%</string>
+    <string name="vibration">Vibración: %s</string>
+    <string name="vibration_on">Activada</string>
+    <string name="vibration_off">Desactivada</string>
+
+    <!-- Status -->
+    <string name="temperature">Temperatura: %.1f°C</string>
+    <string name="battery">Batería: %d%%</string>
+    <string name="time_remaining" formatted="false">Tiempo restante: %02d:%02d</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Warmdry Service</string>
+    <string name="notification_channel_description">Notificaciones del servicio de calentamiento</string>
+    <string name="notification_title">Warmdry activo 🔥</string>
+    <string name="notification_running">Generando calor - Temp: %.1f°C</string>
+    <string name="notification_warning">⚠️ Temperatura alta - Apagado en 3 min</string>
+    <string name="notification_complete">✓ Sesión completada</string>
+
+    <!-- Safety -->
+    <string name="safety_temp_limit">Límite de temperatura alcanzado (%.1f°C)</string>
+    <string name="safety_battery_low">Batería muy baja (%d%%). Detenido por seguridad.</string>
+    <string name="safety_time_limit">Tiempo máximo alcanzado</string>
+
+    <!-- Errors -->
+    <string name="error_battery_too_low">Batería demasiado baja. Carga al menos al 20%%.</string>
+    <string name="error_permission_denied">Permiso denegado. La app no funcionará correctamente.</string>
+</resources>
